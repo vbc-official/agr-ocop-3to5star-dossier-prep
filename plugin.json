@@ -1,0 +1,17 @@
+{
+  "name": "agr-ocop-3to5star-dossier-prep",
+  "displayName": "Lập hồ sơ sản phẩm tham gia đánh giá phân hạng OCOP 3 đến 5 sao",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-ocop-3to5star-dossier-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập hồ sơ sản phẩm tham gia đánh giá phân hạng OCOP 3 đến 5 sao - chuẩn bị trọn bộ hồ sơ, hoàn thiện câu chuyện sản phẩm, bao bì nhãn mác | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-ocop-3to5star-dossier-prep cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-ocop-3to5star-dossier-prep"
+  ]
+}
